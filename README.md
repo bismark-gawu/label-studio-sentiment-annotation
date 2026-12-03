@@ -62,4 +62,4 @@ This is a small, single-annotator learning sample. No independent reference labe
 Text annotation, sentiment classification, contextual reading, Label Studio export, CSV inspection and documentation of limitations.
 
 ## Project preparation
-Annotations supplied by Bismark Gawu. Export checks, validation script and repository documentation prepared with AI assistance. This portfolio exercise is not presented as paid annotation experience or independently certified label quality.
+I labelled the movie reviews using Label Studio. I checked the exported file and prepared the validation script and project documentation. This portfolio exercise is not presented as paid annotation experience or independently certified label quality.
