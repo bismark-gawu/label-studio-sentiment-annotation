@@ -1,0 +1,16 @@
+{
+  "exported_rows": 98,
+  "labels": {
+    "Negative": 54,
+    "Positive": 44
+  },
+  "label_percentages": {
+    "Negative": 55.1,
+    "Positive": 44.9
+  },
+  "missing_reviews": 0,
+  "missing_labels": 0,
+  "unique_review_texts": 98,
+  "unique_annotation_ids": 98,
+  "unique_annotator_ids": 1
+}
